@@ -2787,7 +2787,8 @@ document.addEventListener('touchstart', () => {}, { passive: true });
 // (spread so they overlap little and leave the words free), in a new random order every time; out like the trail.
 // Phones: like TapStack. One compact pile on the words (kept on screen), photos dropped one by one at 70% size.
 // A halo round the words (halo) is clickable and keeps the cursor trail away from them.
-// Designer: a hidden Div [data-team-burst] on the page holds the team photos (plain Image elements, swap or add freely).
+// Designer: the Team Burst component (About group) holds the team photos as Image Trail Item components in its Slot;
+// its Words prop fills data-team-burst. Hidden live, shown as a row in the Designer only (its hidden-embed).
 // The words: either a link in the text with the URL #team, or (no such link) the phrase in data-team-burst="team of
 // twelve", which is found in .about-body_text and wrapped.
 (() => {
